@@ -1,0 +1,1 @@
+{"1hk0":{"UniProt":{"P07320":{"name":"CRGD_HUMAN","mappings":[{"entity_id":1,"chain_id":"X","struct_asym_id":"A","unp_start":2,"unp_end":174,"start":{"author_residue_number":1,"author_insertion_code":"","residue_number":1},"end":{"author_residue_number":174,"author_insertion_code":"","residue_number":173},"identity":1.0,"coverage":0.994}],"identifier":"CRGD_HUMAN"}}}}

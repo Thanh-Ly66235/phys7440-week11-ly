@@ -1,0 +1,68 @@
+[
+  {
+    "id": "hbb-mean-plddt",
+    "regime": "typical",
+    "predicted": "97.19",
+    "error": 0.0,
+    "pull": null,
+    "passed": true,
+    "failure": null,
+    "n_tool_calls": 1,
+    "stop": null
+  },
+  {
+    "id": "hbb-e7v-plddt",
+    "regime": "typical",
+    "predicted": "96.56",
+    "error": 0.0,
+    "pull": null,
+    "passed": true,
+    "failure": null,
+    "n_tool_calls": 1,
+    "stop": null
+  },
+  {
+    "id": "hbb-e7v-alphamissense",
+    "regime": "typical",
+    "predicted": "0.2229",
+    "error": 0.0,
+    "pull": null,
+    "passed": true,
+    "failure": null,
+    "n_tool_calls": 1,
+    "stop": null
+  },
+  {
+    "id": "tp53-r175h-plddt",
+    "regime": "typical",
+    "predicted": "96.62",
+    "error": 0.0,
+    "pull": null,
+    "passed": true,
+    "failure": null,
+    "n_tool_calls": 1,
+    "stop": null
+  },
+  {
+    "id": "tp53-r175h-alphamissense",
+    "regime": "typical",
+    "predicted": "0.9857",
+    "error": 0.0,
+    "pull": null,
+    "passed": true,
+    "failure": null,
+    "n_tool_calls": 1,
+    "stop": null
+  },
+  {
+    "id": "hbb-dna-accession",
+    "regime": "typical",
+    "predicted": "P68871",
+    "error": null,
+    "pull": null,
+    "passed": true,
+    "failure": null,
+    "n_tool_calls": 1,
+    "stop": null
+  }
+]

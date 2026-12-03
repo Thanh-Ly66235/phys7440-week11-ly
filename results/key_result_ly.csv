@@ -1,0 +1,5 @@
+model,n,rmse_kcal_mol,rmse_ci95_low,rmse_ci95_high,delta_rmse_vs_baseline,delta_ci95_low,delta_ci95_high,mae_kcal_mol,pearson_r,spearman_rho,meets_success_threshold
+Null (S2648 mean),669,1.622546,1.40581,1.88763,0.084456,-0.001544,0.165002,1.22556,-0.0,,False
+PhysChem-Ridge baseline (Week 8),669,1.53809,1.272199,1.86504,,,,1.132968,0.320303,0.330441,False
+"HGB, sequence only (control)",669,1.558629,1.282721,1.894222,0.020538,-0.020376,0.080137,1.122876,0.315989,0.350026,False
+AF-ΔΔG (sequence + AlphaFold),669,1.567687,1.273558,1.919221,0.029597,-0.048983,0.093335,1.133374,0.33741,0.364932,False

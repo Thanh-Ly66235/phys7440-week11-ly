@@ -1,0 +1,20 @@
+# Exact versions of every package that can change a number or a pixel of the key result.
+# Used as a pip *constraints* file (make setup: pip install -r requirements.txt -c requirements-lock.txt),
+# so these pins apply whenever the package is installed. Tested on Python 3.13 (Linux x86_64) and, for the
+# packages marked *, on Python 3.14 (Fedora 44). Change a pin only together with a new committed result.
+numpy==2.5.5            # *
+pandas==3.1.1           # *
+scikit-learn==1.9.1     # *
+scipy==1.18.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.11.2      # *
+pillow==13.0.0
+contourpy==1.4.0
+kiwisolver==1.5.1
+fonttools==4.69.1
+pyarrow==26.0.1         # *
+httpx==0.28.1           # *
+tenacity==9.2.1         # *
+python-json-logger==4.2.0
+pint==0.26.2            # *

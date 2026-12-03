@@ -1,0 +1,31 @@
+Honda grid: 101 points, 0.1000-10000 GeV, step in log10 E = 0.0500
+numu  Honda points per Super-K bin (her rule): [4, 4, 4, 4, 4, 4, 4, 4, 10, 10, 20, 20]
+numu  log10 E of the grid point nearest each lower edge: [-0.599998, -0.399997, -0.199998, 0.0, 0.200002, 0.400002, 0.600003, 0.800002, 1.0, 1.500003, 2.0, 3.0]
+nue   Honda points per Super-K bin (her rule): [4, 4, 4, 4, 4, 4, 4, 4, 4, 10, 10]
+nue   log10 E of the grid point nearest each lower edge: [-0.799998, -0.599998, -0.399997, -0.199998, 0.0, 0.200002, 0.400002, 0.600003, 0.800002, 1.0, 1.500003]
+
+Per-bin bias of her grid-point mean vs the log-uniform bin mean (%):
+  numu  [-0.9, 0.3, 1.2, 2.1, 3.1, 4.0, 4.7, 5.2, 5.5, 5.9, 6.5, 7.8]
+  nue   [-2.6, -1.0, 0.3, 1.5, 2.6, 3.8, 5.0, 6.1, 6.9, 7.7, 8.5]
+
+R (uncorrelated error); relative difference from her rule
+  her rule (committed)     sub-GeV   sigma R = 0.5952 ± 0.0686   +0.00 %
+  her rule (committed)     sub-GeV   flux  R = 0.5718 ± 0.0799   +0.00 %
+  her rule (committed)     multi-GeV sigma R = 0.7012 ± 0.0775   +0.00 %
+  her rule (committed)     multi-GeV flux  R = 0.6954 ± 0.0920   +0.00 %
+  log-uniform bin mean     sub-GeV   sigma R = 0.5984 ± 0.0690   +0.53 %
+  log-uniform bin mean     sub-GeV   flux  R = 0.5777 ± 0.0807   +1.02 %
+  log-uniform bin mean     multi-GeV sigma R = 0.6954 ± 0.0768   -0.82 %
+  log-uniform bin mean     multi-GeV flux  R = 0.6907 ± 0.0914   -0.68 %
+  at Super-K bin energy    sub-GeV   sigma R = 0.5964 ± 0.0687   +0.19 %
+  at Super-K bin energy    sub-GeV   flux  R = 0.5749 ± 0.0804   +0.54 %
+  at Super-K bin energy    multi-GeV sigma R = 0.6964 ± 0.0769   -0.68 %
+  at Super-K bin energy    multi-GeV flux  R = 0.6935 ± 0.0918   -0.29 %
+  exact integral (C1 fix)  sub-GeV   sigma R = 0.5983 ± 0.0690   +0.51 %
+  exact integral (C1 fix)  sub-GeV   flux  R = 0.5755 ± 0.0805   +0.65 %
+  exact integral (C1 fix)  multi-GeV sigma R = 0.6931 ± 0.0766   -1.16 %
+  exact integral (C1 fix)  multi-GeV flux  R = 0.6885 ± 0.0911   -1.00 %
+
+Power-law check of the bin-mean rule (Φ ∝ E^-2.7, i.e. E²Φ ∝ E^-0.7, bin [-0.6, -0.4)):
+  grid points used [-0.6, -0.55, -0.5, -0.45]: mean/exact - 1 = +4.08 %
+  log-log trapezoid (400 steps):          mean/exact - 1 = +5.4e-08

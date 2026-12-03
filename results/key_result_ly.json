@@ -1,0 +1,177 @@
+{
+  "title": "Key result: S669 RMSE of AF-ΔΔG vs the Week 8 baseline (PHYS 7440, Assignment 10)",
+  "reproduce": "make result   (= python analysis_ly.py)",
+  "question": "Does AF-ΔΔG predict ΔΔG on S669 better than the sequence-only Week 8 baseline?",
+  "answer": "RMSE = 1.568 kcal/mol vs threshold 1.36 kcal/mol (RT ln10 at 298.15 K): DOES NOT MEET the success threshold; improvement over baseline is NOT significant",
+  "inputs": {
+    "variants_content_sha256": "0216c3258d42f03056535bbfbc7860fe3d9b1ef17088240fa7c858b553beaeb0",
+    "variants_parquet_sha256": "2e8839172ae57130a848c1d3b9cbfc03b991251d810c8d160b117ffa66dd51c0",
+    "baseline_results_sha256": "891aef4ff8a1e5307f52acd7c2d2b04cccc069a1f4688baadc8c8710854cce49",
+    "code_sha256": {
+      "analysis_ly.py": "c111b3143f0b43e404ef94f21bb5667d32dac297d916dba7c7551bf76a98ba89",
+      "scoring_ly.py": "50d24b04772e423c1b7a4b9622efcd593dea06f1a548f63a832b9eef841ffcc3",
+      "features_ly.py": "0182bad1ce4cc35a37a30df8c8056442436031be8bec232c4ec8ef9acfb05290",
+      "data_pipeline_ly.py": "767c5b2c8a9e0edc597a46b9c1544044f79369fead3c6c86c4b72a55718c0ee2"
+    }
+  },
+  "random_seeds": {
+    "python_random": 42,
+    "numpy_global": 42,
+    "bootstrap_generator": 7440,
+    "hgb_random_state": 7440,
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1",
+    "python-json-logger": "4.2.0"
+  },
+  "n_test": 669,
+  "n_test_with_alphafold_features": 620,
+  "n_train": 2648,
+  "n_train_with_alphafold_features": 2295,
+  "week8_baseline_check": {
+    "max_abs_deviation_kcal_mol": 0.0,
+    "n": 669
+  },
+  "hyperparameters": {
+    "hgb_seq": {
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 20
+    },
+    "af_ddg": {
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 20
+    }
+  },
+  "ridge_alpha": 177.827941,
+  "cv_rmse_s2648": {
+    "ridge": 1.356683846,
+    "hgb_seq": 1.334645154,
+    "af_ddg": 1.280681007
+  },
+  "scores": {
+    "Null (S2648 mean)": {
+      "rmse_kcal_mol": 1.622546317,
+      "mae_kcal_mol": 1.225559741,
+      "bias_kcal_mol": -0.03068987622,
+      "pearson_r": -7.856442394e-17,
+      "spearman_rho": NaN,
+      "n": 669,
+      "rmse_in_RT": 2.738544358,
+      "rmse_kJ_mol": 6.788733789
+    },
+    "PhysChem-Ridge baseline (Week 8)": {
+      "rmse_kcal_mol": 1.538090064,
+      "mae_kcal_mol": 1.132967832,
+      "bias_kcal_mol": -0.02380378039,
+      "pearson_r": 0.3203034248,
+      "spearman_rho": 0.3304405606,
+      "n": 669,
+      "rmse_in_RT": 2.595998538,
+      "rmse_kJ_mol": 6.435368826
+    },
+    "HGB, sequence only (control)": {
+      "rmse_kcal_mol": 1.558628519,
+      "mae_kcal_mol": 1.122875804,
+      "bias_kcal_mol": -0.0238921723,
+      "pearson_r": 0.3159891345,
+      "spearman_rho": 0.350025757,
+      "n": 669,
+      "rmse_in_RT": 2.630663478,
+      "rmse_kJ_mol": 6.521301722
+    },
+    "AF-ΔΔG (sequence + AlphaFold)": {
+      "rmse_kcal_mol": 1.56768726,
+      "mae_kcal_mol": 1.133374432,
+      "bias_kcal_mol": 0.1406159093,
+      "pearson_r": 0.3374097102,
+      "spearman_rho": 0.3649321297,
+      "n": 669,
+      "rmse_in_RT": 2.645952881,
+      "rmse_kJ_mol": 6.559203497
+    }
+  },
+  "rmse_ci95": {
+    "Null (S2648 mean)": {
+      "value": 1.622546317,
+      "se": 0.1253759666,
+      "ci_low": 1.405809949,
+      "ci_high": 1.88763007,
+      "n_boot": 2000
+    },
+    "PhysChem-Ridge baseline (Week 8)": {
+      "value": 1.538090064,
+      "se": 0.1512416872,
+      "ci_low": 1.272199176,
+      "ci_high": 1.865040134,
+      "n_boot": 2000
+    },
+    "HGB, sequence only (control)": {
+      "value": 1.558628519,
+      "se": 0.1565337403,
+      "ci_low": 1.282720605,
+      "ci_high": 1.894222207,
+      "n_boot": 2000
+    },
+    "AF-ΔΔG (sequence + AlphaFold)": {
+      "value": 1.56768726,
+      "se": 0.1670204439,
+      "ci_low": 1.273557517,
+      "ci_high": 1.919220573,
+      "n_boot": 2000
+    }
+  },
+  "delta_rmse_vs_baseline": {
+    "Null (S2648 mean)": {
+      "delta": 0.08445625302,
+      "ci_low": -0.001544407176,
+      "ci_high": 0.1650023739,
+      "p_not_better": 0.973
+    },
+    "HGB, sequence only (control)": {
+      "delta": 0.02053845514,
+      "ci_low": -0.02037572501,
+      "ci_high": 0.08013694623,
+      "p_not_better": 0.8285
+    },
+    "AF-ΔΔG (sequence + AlphaFold)": {
+      "delta": 0.0295971966,
+      "ci_low": -0.04898336502,
+      "ci_high": 0.09333498338,
+      "p_not_better": 0.7415
+    }
+  },
+  "delta_rmse_af_ddg_vs_sequence_control": {
+    "delta": 0.009058741462,
+    "ci_low": -0.1040520714,
+    "ci_high": 0.09515599927,
+    "p_not_better": 0.521
+  },
+  "delta_rmse_af_ddg_vs_baseline_on_af_subset": {
+    "delta": 0.03192785137,
+    "ci_low": -0.05419377138,
+    "ci_high": 0.1022236576,
+    "p_not_better": 0.7575
+  },
+  "outputs": {
+    "figure": "results/key_result_ly.png",
+    "figure_sha256": "1059a3b77c96830307e193911793c08b85dc7b16fc439bd1644e0ad8dcaa1418",
+    "figure_pixels_sha256": "9faca92e2de047290eb575f91d49a2e869a742b9fecef02eaf72a8e8a5badc78",
+    "table_csv": "results/key_result_ly.csv",
+    "table_md": "results/key_result_ly.md",
+    "predictions": "results/key_result_predictions_s669_ly.csv",
+    "log": "logs/key_result_ly.jsonl"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "analysis": {
+    "files": {
+      "results/key_result_ly.csv": {
+        "run1": "cad875b67c66990d",
+        "run2": "cad875b67c66990d",
+        "committed": "cad875b67c66990d",
+        "runs_identical": true,
+        "matches_committed": true,
+        "ok": true
+      },
+      "results/key_result_ly.md": {
+        "run1": "e542f41921b07408",
+        "run2": "e542f41921b07408",
+        "committed": "e542f41921b07408",
+        "runs_identical": true,
+        "matches_committed": true,
+        "ok": true
+      },
+      "results/key_result_ly.json": {
+        "run1": "7f24acc80b77ea36",
+        "run2": "7f24acc80b77ea36",
+        "committed": "7f24acc80b77ea36",
+        "runs_identical": true,
+        "matches_committed": true,
+        "ok": true
+      },
+      "results/key_result_predictions_s669_ly.csv": {
+        "run1": "7e5fa91d0c8ad362",
+        "run2": "7e5fa91d0c8ad362",
+        "committed": "7e5fa91d0c8ad362",
+        "runs_identical": true,
+        "matches_committed": true,
+        "ok": true
+      },
+      "results/key_result_ly.png": {
+        "run1": "1059a3b77c968303",
+        "run2": "1059a3b77c968303",
+        "committed": "1059a3b77c968303",
+        "runs_identical": true,
+        "matches_committed": true,
+        "pixels_run1": "9faca92e2de04729",
+        "pixels_committed": "9faca92e2de04729",
+        "pixels_identical": true,
+        "ok": true
+      }
+    },
+    "trace_fingerprints": [
+      "7a0ec4159571f9ca",
+      "7a0ec4159571f9ca"
+    ],
+    "traces_identical": true,
+    "tool_calls_per_run": [
+      45,
+      45
+    ],
+    "ok": true
+  },
+  "pipeline": {
+    "committed_content_sha256": "0216c3258d42f03056535bbfbc7860fe3d9b1ef17088240fa7c858b553beaeb0",
+    "runs": [
+      {
+        "content_sha256": "0216c3258d42f03056535bbfbc7860fe3d9b1ef17088240fa7c858b553beaeb0",
+        "matches_committed": true,
+        "csv_sha256": "0216c3258d42f030",
+        "tool_calls": 1201
+      },
+      {
+        "content_sha256": "0216c3258d42f03056535bbfbc7860fe3d9b1ef17088240fa7c858b553beaeb0",
+        "matches_committed": true,
+        "csv_sha256": "0216c3258d42f030",
+        "tool_calls": 1201
+      }
+    ],
+    "committed_csv_sha256": "0216c3258d42f030",
+    "trace_fingerprints": [
+      "d41fe5eb59212970",
+      "d41fe5eb59212970"
+    ],
+    "traces_identical": true,
+    "ok": true
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1",
+    "python-json-logger": "4.2.0"
+  },
+  "ok": true
+}
